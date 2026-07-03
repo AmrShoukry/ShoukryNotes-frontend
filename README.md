@@ -25,8 +25,8 @@ React frontend for a notes app with authentication, markdown notes, search, filt
 1. Clone the repository and go to the frontend folder:
 
 ```bash
-git clone <repository-url>
-cd notes-frontend
+git clone https://github.com/AmrShoukry/ShoukryNotes-frontend.git
+cd ShoukryNotes-frontend
 ```
 
 2. Install dependencies:
@@ -68,8 +68,8 @@ npm run dev
 
 ## Environment Variables
 
-| Variable       | Description        | Example                      |
-| -------------- | ------------------ | ---------------------------- |
+| Variable       | Description          | Example                     |
+| -------------- | -------------------- | --------------------------- |
 | `VITE_API_URL` | Backend API base URL | `http://localhost:5000/api` |
 
 ## Features
@@ -110,3 +110,4 @@ The output is generated in the `dist` folder. Serve it with any static file host
 ```bash
 npm run preview
 ```
+
